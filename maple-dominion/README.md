@@ -1,6 +1,6 @@
-# Maple Dominion — Practical Tech Clinic
+# Maple Dominion — Business Intelligence, Software & Training
 
-A **separate, working Phase 1 website** for Maple Dominion Consulting Inc. Nothing in this folder replaces or configures the Yere application. The separate Vercel review site is now live; no existing domain or Yere deployment has been changed. See [deployment record](docs/DEPLOYMENT.md).
+A **separate, working Phase 1 website** for Maple Dominion Consulting Inc. The site follows the December 2026 redesign: service-led pages for Business Intelligence, Software Development and Training, a 10-Minute Health Check, and the retained Fix Library, Straight Pricing, Verified Fix Log, Products, Not-a-Fit and Question pages restyled into the same system. Earlier Tech Check routes (`#/tech-check`) and shared results links (`#/report?v=1…`) still resolve. Nothing in this folder replaces or configures the Yere application. The separate Vercel review site is now live; no existing domain or Yere deployment has been changed. See [deployment record](docs/DEPLOYMENT.md).
 
 ## Review the website
 
@@ -29,11 +29,11 @@ The combined [Maple Dominion Blueprint](docs/MAPLE_DOMINION_BLUEPRINT.md) includ
 
 ## What works now
 
-- 10-question browser-local Tech Check, weighted self-reported attention score, top three wins, this-week checklist, bounded time/cost allowances and engagement recommendation.
-- Real local PDF download, print layout and validated results-only share-link reload. A link contains a summary, not raw answers, and is editable/readable by anyone who has it. Preview access and lifetime still apply.
+- 10-Minute Health Check: ten browser-local questions scored /100 overall and by area (Business intelligence, Software, Team skills), with the top three priorities, a plain-English tip for each and a weakest-area next step.
+- Real local PDF download of Health Check results. Earlier Tech Check results links (`#/report?v=1…`) still render their summary snapshot; they contain no raw answers and are editable/readable by anyone who has the link.
 - 10 complete Fix Library entries, keyword/category search, useful empty state and ungated text checklist downloads.
 - Engagement picker with team/problem/urgency, four scoped proposed CAD ranges, inclusions/exclusions and referral/DIY branches.
-- Existing Maple principles/process, three service foundations, actual Maple/Yere branding and owned-product presentation.
+- Business Intelligence, Software Development and Training service pages, Maple principles/process, actual Maple/Yere branding and owned-product presentation.
 - Honest empty Verified Fix Log and blank evidence-ready publishing template.
 - Not a Fit alternatives and context-first 15-minute/free-first-call **requests**.
 - Optional contact only after check results; encoded email draft and download fallback, **not** website-side delivery or confirmed booking.
